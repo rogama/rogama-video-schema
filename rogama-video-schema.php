@@ -4,6 +4,9 @@
  * Description: Genera automáticamente VideoObject schema para vídeos de YouTube en entradas de WordPress (compatible con Yoast SEO).
  * Version: 1.0.0
  * Author: Rogama
+ * Author URI: https://rogamainformatica.es
+ * License: GPLv2 or later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  */
 
 if (!defined('ABSPATH')) {
